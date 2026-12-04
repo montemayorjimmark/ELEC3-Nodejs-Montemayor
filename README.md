@@ -8,7 +8,7 @@
 
 ### N1: Project Setup and Package Management
 
-Initialized an npm project, installed regular and development dependencies, and added a start script.
+[Activity folder](set1/n1-setup) contains the npm project with regular and development dependencies and a start script.
 
 Run from the repository root:
 
@@ -95,3 +95,5 @@ node set2/n6-middleware/index.js
 ```
 
 Use the [N5 endpoint guide](set2/n5-api/README.md) to send requests to http://127.0.0.1:8000. The server terminal logs the time, method, and URL of each request.
+
+![N6 server terminal with the HTTP method, URL, and time of each request](set2/n6-middleware/screenshots/n6_logger.png)
