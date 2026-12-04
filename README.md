@@ -69,3 +69,15 @@ node set2/n4-server/index.js
 Open http://127.0.0.1:8000/ in a browser.
 
 ![N4 Home page at port 8000](set2/n4-server/screenshots/n4_home.png)
+
+### N5: REST-style Student API
+
+[Activity folder and endpoint guide](set2/n5-api) for listing, finding, adding, updating, and deleting sample students.
+
+Run from the repository root:
+
+```powershell
+node set2/n5-api/index.js
+```
+
+Open http://127.0.0.1:8000/api/students to view the sample records.
