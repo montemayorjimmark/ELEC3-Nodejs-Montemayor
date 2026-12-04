@@ -81,3 +81,5 @@ node set2/n5-api/index.js
 ```
 
 Open http://127.0.0.1:8000/api/students to view the sample records.
+
+![N5 student API returning all three sample students](set2/n5-api/screenshots/n5_sample_run.png)
