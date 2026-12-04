@@ -83,3 +83,15 @@ node set2/n5-api/index.js
 Open http://127.0.0.1:8000/api/students to view the sample records.
 
 ![N5 student API returning all three sample students](set2/n5-api/screenshots/n5_sample_run.png)
+
+### N6: Middleware and API Testing
+
+[Activity folder](set2/n6-middleware) extends the N5 student API with middleware for request logging and JSON response headers.
+
+Run from the repository root:
+
+```powershell
+node set2/n6-middleware/index.js
+```
+
+Use the [N5 endpoint guide](set2/n5-api/README.md) to send requests to http://127.0.0.1:8000. The server terminal logs the time, method, and URL of each request.

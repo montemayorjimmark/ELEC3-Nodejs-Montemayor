@@ -3,7 +3,7 @@
 // Activity N6 - Middleware and API Testing
 
 const http = require("node:http");
-const { logRequest } = require("./middleware");
+const { logRequest, setJsonHeader } = require("./middleware");
 const host = "127.0.0.1";
 const port = 8000;
 
@@ -16,7 +16,7 @@ const students = [
 let nextId = 4;
 
 function sendJson(response, status, data) {
-  response.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
+  response.statusCode = status;
   response.end(JSON.stringify(data, null, 2));
 }
 
@@ -95,12 +95,16 @@ async function handleRequest(request, response) {
   return sendJson(response, 200, { message: "Student deleted.", student: removed });
 }
 
-const server = http.createServer((request, response) => {
-  logRequest(request, response, () => handleRequest(request, response)).catch(() => {
+const server = http.createServer(async (request, response) => {
+  try {
+    await logRequest(request, response, () =>
+      setJsonHeader(request, response, () => handleRequest(request, response))
+    );
+  } catch {
     if (!response.headersSent && !response.destroyed) {
       sendJson(response, 500, { error: "Could not process the request." });
     }
-  });
+  }
 });
 server.listen(port, host, () => {
   console.log(`Student API with middleware running at http://${host}:${port}/api/students`);

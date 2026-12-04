@@ -4,4 +4,9 @@ function logRequest(request, response, next) {
   return next();
 }
 
-module.exports = { logRequest };
+function setJsonHeader(request, response, next) {
+  response.setHeader("Content-Type", "application/json; charset=utf-8");
+  return next();
+}
+
+module.exports = { logRequest, setJsonHeader };
