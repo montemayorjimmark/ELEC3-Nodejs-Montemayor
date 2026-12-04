@@ -8,7 +8,7 @@
 
 ### N1: Project Setup and Package Management
 
-Initialized an npm project, installed regular and development dependencies, and added a start script.
+[Activity folder](set1/n1-setup) contains the npm project with regular and development dependencies and a start script.
 
 Run from the repository root:
 
@@ -53,3 +53,47 @@ To remove a file you no longer need, run `node index.js delete notes.txt`.
 ![N3 creating, updating, and reading files](set1/n3-file-manager/screenshots/n3_create_read_update.png)
 
 ![N3 deleting a temporary file and listing the remaining files](set1/n3-file-manager/screenshots/n3_delete_list.png)
+
+## Set 2
+
+### N4: Basic HTTP Server
+
+[Activity folder](set2/n4-server) serves Home, About, and Contact pages, plus a 404 response for an unknown address.
+
+Run from the repository root:
+
+```powershell
+node set2/n4-server/index.js
+```
+
+Open http://127.0.0.1:8000/ in a browser.
+
+![N4 Home page at port 8000](set2/n4-server/screenshots/n4_home.png)
+
+### N5: REST-style Student API
+
+[Activity folder and endpoint guide](set2/n5-api) for listing, finding, adding, updating, and deleting sample students.
+
+Run from the repository root:
+
+```powershell
+node set2/n5-api/index.js
+```
+
+Open http://127.0.0.1:8000/api/students to view the sample records.
+
+![N5 student API returning all three sample students](set2/n5-api/screenshots/n5_sample_run.png)
+
+### N6: Middleware and API Testing
+
+[Activity folder](set2/n6-middleware) extends the N5 student API with middleware for request logging and JSON response headers.
+
+Run from the repository root:
+
+```powershell
+node set2/n6-middleware/index.js
+```
+
+Use the [N5 endpoint guide](set2/n5-api/README.md) to send requests to http://127.0.0.1:8000. The server terminal logs the time, method, and URL of each request.
+
+![N6 server terminal with the HTTP method, URL, and time of each request](set2/n6-middleware/screenshots/n6_logger.png)
