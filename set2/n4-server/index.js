@@ -17,6 +17,11 @@ function sendPage(response, status, title, message) {
   <title>${title}</title>
 </head>
 <body>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a> |
+    <a href="/about">About</a> |
+    <a href="/contact">Contact</a>
+  </nav>
   <main>
     <h1>${title}</h1>
     <p>${message}</p>
@@ -30,6 +35,16 @@ const server = http.createServer((request, response) => {
 
   if (route === "/") {
     sendPage(response, 200, "Home", "Jim Mark Montemayor | IV-BSIT C");
+    return;
+  }
+
+  if (route === "/about") {
+    sendPage(response, 200, "About", "I am a BSIT student learning how to build web applications with Node.js.");
+    return;
+  }
+
+  if (route === "/contact") {
+    sendPage(response, 200, "Contact", "You can reach me through the IV-BSIT C class group.");
     return;
   }
 
