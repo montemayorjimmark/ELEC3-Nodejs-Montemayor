@@ -7,9 +7,9 @@ const host = "127.0.0.1";
 const port = 8000;
 
 const students = [
-  { id: 1, name: "Maria Santos", course: "BSIT" },
-  { id: 2, name: "Juan Cruz", course: "BSIT" },
-  { id: 3, name: "Alex Reyes", course: "BSIT" },
+  { id: 1, name: "Maki Montemayor", course: "BSIT" },
+  { id: 2, name: "Jit Sarmeinto", course: "BSIT" },
+  { id: 3, name: "Mark Tol", course: "BSIT" },
 ];
 
 let nextId = 4;
